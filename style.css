@@ -1,5 +1,10 @@
 @charset "utf-8";
 
+.all{
+    display: flex;
+    flex-direction: column;
+}
+
 nav ul{
 
 }
