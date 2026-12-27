@@ -6,13 +6,14 @@ body{
     font-size: 2rem;
     display: flex;
     background-color: aliceblue;
+    min-height: 100vh;
 }
 
 
 main{
-    flex: 1;
-    min-height: 100vh;
     background-color: skyblue;
+    width: 700px;
+    margin: 0 auto;
 }
 aside{
     min-width: 250px;
@@ -30,4 +31,8 @@ ul{
     padding: 0;
     margin: 0;
     background-color: aqua;
+}
+
+div{
+    margin-top: auto;
 }
